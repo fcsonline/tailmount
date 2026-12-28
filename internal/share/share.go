@@ -166,7 +166,7 @@ func logf(verbose bool) func(format string, args ...any) {
 		switch {
 		case strings.Contains(msg, "got meow from"):
 			log.Printf("client connected")
-		case strings.Contains(msg, "not in allowedClients"):
+		case strings.Contains(msg, "rejected by AllowClient"):
 			log.Printf("rejected a client that is not allowed")
 		}
 	}
